@@ -11,6 +11,18 @@
 
 ## Node js
 1. Aller sur le site Officiel : https://nodejs.org/fr
-2
+2. Appuyez sur le bouton Obtenir Node.js
+3. Normalement la version qui sera proposé sera une version (LTS) par exemple v22.18.0 (LTS) pour ...(votre système d'exploitation) et laissé le reste afficher à l'origine
+4. Cliquez ensuite sur Windows Installateur (.msi)/ Windows Installer (.msi)
+5. puis terminer la configuration du logiciel sur votre machine
 
 ## NPM
+Le NPM est inclu dedans dans la procedure pour installer le Node mais peut être Installer aussi grace à cette commande 
+**npm install -g npm**
+
+# Les versions 
+* Git = git version 2.50.1.windows.1
+* Webstorm = WebStorm 2025.2
+* Node js = v22.18.0
+* NPM = 10.9.3
+
