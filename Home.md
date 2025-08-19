@@ -1,0 +1,16 @@
+# I321
+
+## GIT SCM
+1. Aller sur le site de git pour ensuite l'installer : [GIT Download](http://git-scm.com/downloads/win)
+2. Vérifier si git a été Mis sur la machine
+
+## WebStorm
+1. Aller sur le site [JETBRAINS ](https://www.jetbrains.com/webstorm/promo/?source=google&medium=cpc&campaign=EMEA_en_WEST_WebStorm_Branded&term=webstorm&content=717267885069&gad_source=1&gad_campaignid=9641686227&gbraid=0AAAAADloJzjAW9M6YLBxA2XSJfGDILcSH&gclid=Cj0KCQjwwZDFBhCpARIsAB95qO3HKXulHSykae7ZeWvnK37Sa_msSoQncmlN3V5nY-pyGf9P1rv9kYYaAkCrEALw_wcB)
+2. Cliquez sur Download installer le 
+ Si ce n'est pas encore fait Crée votre compte sur le Site JETBRAINS pour avoir la possibilité d'installer plus de choses
+
+## Node js
+1. Aller sur le site Officiel : https://nodejs.org/fr
+2
+
+## NPM
